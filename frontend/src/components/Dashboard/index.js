@@ -13,6 +13,8 @@ import { getAppBarStyles } from '../../util/styles/componentStyles';
 import MoonIcon from '../../assets/moon.svg';
 import LightIcon from '../../assets/sun.svg';
 import Home from '../Pages/Home';
+import Documentation from './Documentation';
+import '../../styles/styleNav.css';
 import DiscordButton from './discord';
 import { FaProductHunt } from "react-icons/fa";
 const ElevationScroll = (props) => {
@@ -67,6 +69,7 @@ const Dashboard = (props) => {
                                         />
                                     </a>
                                 </div>
+                                <Documentation />
                                 <IconButton
                                     className={classes.themeIcon}
                                     onClick={handleThemeChange}
