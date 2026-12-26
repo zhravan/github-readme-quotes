@@ -57,11 +57,12 @@ const Dashboard = (props) => {
                                     <DiscordButton />
                                     <a
                                         className='p'
+                                        aria-label='View GitHub Readme Quotes on Product Hunt'
                                         href='https://www.producthunt.com/posts/dynamic-github-profile-readme-quotes?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-dynamic-github-profile-readme-quotes'
                                         target='_blank'
                                         rel='noreferrer'
                                     >
-                                        <FaProductHunt className='product-sm'/>
+                                        <FaProductHunt className='product-sm' aria-hidden='true' />
                                         <img
                                             className='product'
                                             src='https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=276934&theme=light'

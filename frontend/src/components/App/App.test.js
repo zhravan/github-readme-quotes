@@ -4,6 +4,14 @@ import App from './App';
 
 jest.mock('../Pages/Home', () => () => null);
 
+test('the Product Hunt link has a name even when the badge is hidden', () => {
+  render(<App />);
+  screen.getByAltText(/Product Hunt/).hidden = true;
+  expect(screen.getByRole('link', { name: /Product Hunt/ })).toHaveAttribute(
+    'href', expect.stringContaining('www.producthunt.com')
+  );
+});
+
 test('read project documentation without leaving the dashboard', async () => {
   render(<App />);
   userEvent.click(screen.getByRole('button', { name: 'Documentation' }));
