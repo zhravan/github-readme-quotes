@@ -18,7 +18,7 @@
     border-radius: 50%;
     
 }
-@media (min-width:820px) {
+@media (min-width:821px) {
     .discord-sm{
         display: none;
     }
@@ -26,7 +26,7 @@
         display: none;
     }
 }
-@media (max-width:820px){
+@media not all and (min-width:821px) {
     .discord{
         display: none;
     }

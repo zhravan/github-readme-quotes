@@ -107,3 +107,4 @@ dist
 # Frontend 
 frontend/build
 frontend/node_modules
+frontend/src/documents.json
